@@ -1,3 +1,4 @@
+from pathlib import Path
 import os
 import pandas as pd
 import numpy as np 
@@ -7,7 +8,8 @@ start = 74000
 end   = start + 70000
 plot  = True 
 
-data = pd.read_csv(f"collected_data/beacon_10s_radiooff.csv", skiprows=6)
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+data = pd.read_csv(DATA_DIR / "beacon_10s_radiooff.csv", skiprows=6)
 current = np.mean(data["Curr avg 1"][start:end])
 voltage = np.mean(data["Volt avg 1"][start:end])
 print(end - start)

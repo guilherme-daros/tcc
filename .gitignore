@@ -1,6 +1,36 @@
-# output directories
-build
-images
+# Firmware build outputs
+build/
+images/
+firmware/build/
+firmware/images/
 
-# cache
-python/__pycache__
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*-eps-converted-to.pdf
+
+# OS
+.DS_Store

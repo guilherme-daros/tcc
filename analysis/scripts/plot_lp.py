@@ -1,3 +1,4 @@
+from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 from math import ceil
@@ -7,8 +8,11 @@ from modeling import *
 from utils import *
 
 
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+
 def main():
-    file1 = pd.read_csv("collected_data/lp_no_led.csv", skiprows=6)
+    file1 = pd.read_csv(DATA_DIR / "lp_no_led.csv", skiprows=6)
 
     fig = plt.figure(figsize=(14, 6))
     fig.text(

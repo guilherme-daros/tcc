@@ -1,3 +1,4 @@
+from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 from math import ceil
@@ -7,15 +8,18 @@ from modeling import *
 from utils import *
 
 
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+
 def main():
-    file1 = pd.read_csv("collected_data/only_features.csv", skiprows=6)
+    file1 = pd.read_csv(DATA_DIR / "only_model.csv", skiprows=6)
 
     fig = plt.figure(figsize=(14, 6))
     fig.text(
         0.05, 0.5, "Consumo Instantâneo de Potência [W]", fontsize=20, va='center', rotation='vertical')
     fig.text(0.5, 0.01, "Tempo [s]", fontsize=20, ha='center')
 
-    power = filter(file1["Curr avg 1"] * file1["Volt avg 1"], 32)
+    power = filter(file1["Curr avg 1"] * file1["Volt avg 1"], 16)
 
     plt.plot(power, 'b')
 
@@ -25,7 +29,7 @@ def main():
 
     plt.ylim(0, 0.25)
     plt.grid()
-    fig.savefig("only_features.eps", bbox_inches='tight')
+    fig.savefig("only_model.eps", bbox_inches='tight')
 
 
 if __name__ == "__main__":
