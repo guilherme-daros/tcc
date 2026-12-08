@@ -1,11 +1,13 @@
-### Trabalho de Conclusão de Curso
-Este repositório contém os slides em formato LaTeX utilizados na defesa do meu trabalho de conclusão de curso, submetido ao Departamento de Engenharia Elétrica e Eletrônica da Universidade Federal de Santa Catarina (UFSC) para a obtenção do título de Bacharel em Engenharia Eletrônica.
+# Slides da Defesa
 
-O trabalho, sob o título *"Uma Análise da Eficiência Energética do Processamento em um Dispositivo IoT versus Processamento em um Servidor"* em questão foi defendido no dia 20 de Fevereiro de 2024, diante da banca avaliadora composta por:
-- Prof. Richard Demo Souza, Dr. (UFSC) [Orientador];
-- Prof. Glauber Gomes de Oliveira Brante, Dr. (UTFPR);
-- Prof. Walter Pereira Carpes Junior, Dr.(UFSC).
+Material em LaTeX Beamer referente aos slides utilizados na defesa do Trabalho de Conclusão de Curso, realizada em 20 de fevereiro de 2024 na Universidade Federal de Santa Catarina (UFSC).
 
-#### Links Úteis
-- [Código](https://github.com/guilherme-daros/tcc-dev) 
-- [Texto](https://github.com/guilherme-daros/tcc-texto)
+## Conteúdo
+
+- `beamerthemeLecture.sty`: tema Beamer customizado utilizado na apresentação.
+
+> **Nota:** O arquivo `.tex` principal da apresentação e o PDF compilado não estavam versionados no repositório original `tcc-slides`; caso deseje adicioná-los futuramente, basta colocá-los neste diretório junto ao tema `beamerthemeLecture.sty`.
+
+---
+
+← [Voltar ao README principal](../README.md)

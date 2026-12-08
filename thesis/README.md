@@ -1,11 +1,39 @@
-### Trabalho de Conclusão de Curso
-Este repositório contém o texto em formato LaTeX do meu trabalho de conclusão de curso, submetido ao Departamento de Engenharia Elétrica e Eletrônica da Universidade Federal de Santa Catarina (UFSC) para a obtenção do título de Bacharel em Engenharia Eletrônica.
+# Monografia (Texto em LaTeX)
 
-O trabalho, sob o título *"Uma Análise da Eficiência Energética do Processamento em um Dispositivo IoT versus Processamento em um Servidor"* em questão foi defendido no dia 20 de Fevereiro de 2024, diante da banca avaliadora composta por:
-- Prof. Richard Demo Souza, Dr. (UFSC) [Orientador];
-- Prof. Glauber Gomes de Oliveira Brante, Dr. (UTFPR);
-- Prof. Walter Pereira Carpes Junior, Dr.(UFSC).
+Fonte em LaTeX da monografia do Trabalho de Conclusão de Curso, intitulada *"Uma Análise da Eficiência Energética do Processamento em um Dispositivo IoT versus Processamento em um Servidor"*, formatada segundo o padrão da UFSC com a classe `ufsc-thesis` (baseada em `abnTeX2`).
 
-#### Links Úteis
-- [Código](https://github.com/guilherme-daros/tcc-dev)  
-- [Slides](https://github.com/guilherme-daros/tcc-slides)
+## Estrutura
+
+```text
+thesis/
+├── main.tex            # Documento LaTeX principal
+├── mybibliography.bib  # Referências bibliográficas (BibLaTeX / Biber)
+├── ufsc-thesis.cls     # Classe LaTeX para trabalhos acadêmicos da UFSC
+├── ficha-cat.pdf       # Ficha catalográfica em PDF
+├── imagens/            # Figuras e gráficos incluídos no texto (.eps / .png)
+├── Template.md         # Documentação original da classe ufsc-thesis
+└── template-antigo/    # Arquivos legados do template UFSC
+```
+
+## Compilação
+
+Com uma distribuição LaTeX instalada (TeX Live com pacotes `abntex2`, `biblatex` e `biber`), compile a partir do diretório `thesis/`:
+
+```bash
+cd thesis
+latexmk -pdf main.tex
+```
+
+Ou manualmente:
+
+```bash
+cd thesis
+pdflatex main.tex
+biber main
+pdflatex main.tex
+pdflatex main.tex
+```
+
+---
+
+← [Voltar ao README principal](../README.md)
